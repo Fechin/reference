@@ -816,3 +816,4 @@ Copy whole doc to clipboard
 - [Vim cheatsheet](https://vim.rtorr.com/) _(vim.rotrr.com)_
 - [Vim documentation](http://vimdoc.sourceforge.net/htmldoc/) _(vimdoc.sourceforge.net)_
 - [Interactive Vim tutorial](http://openvim.com/) _(openvim.com)_
+- [Interactive Vim course](https://www.vimninja.com/) _(vimninja.com)_
