@@ -247,6 +247,7 @@ intro:
 ### Video generator
 
 - [![Favicon](https://icon.horse/icon/invideo.io) Invideo](https://invideo.io)
+- [![Favicon](https://icon.horse/icon/spokesx.com) SpokesX](https://www.spokesx.com)
 - [![Favicon](https://icon.horse/icon/replicate.com/google-research/frame-interpolation) Film](https://replicate.com/google-research/frame-interpolation)
 - [![Favicon](https://icon.horse/icon/synthesia.io) Synthesia](https://synthesia.io)
 - [![Favicon](https://icon.horse/icon/movio.la) Movio](https://movio.la)
