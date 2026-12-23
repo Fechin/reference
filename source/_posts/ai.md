@@ -65,6 +65,7 @@ intro:
 - [![Favicon](https://icon.horse/icon/openai.com/blog/dall-e) Dall-e](https://openai.com/blog/dall-e)
 - [![Favicon](https://icon.horse/icon/flowrite.com) Flowrite](https://flowrite.com)
 - [![Favicon](https://icon.horse/icon/golden.com) Golden](https://golden.com)
+- [![Favicon](https://icon.horse/icon/orkas.ai) Orkas](https://orkas.ai/?source=gh_quickref)
 - [![Favicon](https://icon.horse/icon/picturethisai.com) Picturethis](https://picturethisai.com)
 - [![Favicon](https://icon.horse/icon/wandb.ai/site) Weights & biases](https://wandb.ai/site)
 - [![Favicon](https://icon.horse/icon/vwo.com/ab-testing-openai-gpt-3) Vwo humans vs ai](https://vwo.com/ab-testing-openai-gpt-3)
