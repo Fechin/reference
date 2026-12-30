@@ -660,6 +660,7 @@ intro:
 - [![Favicon](https://icon.horse/icon/vocads.com) Vocads survey](https://vocads.com)
 - [![Favicon](https://icon.horse/icon/whisperapi.com) Whisperapi](https://whisperapi.com)
 - [![Favicon](https://icon.horse/icon/createaivoiceovers.com) Createaivoiceovers](https://createaivoiceovers.com)
+- [![Favicon](https://icon.horse/icon/voicetestlab.com) Voicetestlab](https://voicetestlab.com)
 
 {.icon-list .marker-none}
 
