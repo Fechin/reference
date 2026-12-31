@@ -65,6 +65,9 @@ Reference provides cheat sheets for the following:
 - [Laravel](https://cheatsheets.zip/laravel.html): [Laravel](https://laravel.com/docs/8.x/) is an expressive and
   progressive web application framework for PHP. This cheat sheet provides a reference for common commands and features
   for Laravel 8.
+- [LogBrew CLI](https://cheatsheets.zip/logbrew.html): A quick reference cheat sheet for
+  [LogBrew CLI](https://github.com/LogBrewCo/cli) covering installation, authentication, SDK setup, log search, issue
+  triage, and MCP commands.
 - [MATLAB](https://cheatsheets.zip/matlab.html): This quick reference cheat sheet provides an example introduction to
   using the [MATLAB](https://mathworks.cn/) scientific computing language to get started quickly
 - [Markdown](https://cheatsheets.zip/markdown.html): This is a quick reference cheat sheet to the Markdown syntax.
